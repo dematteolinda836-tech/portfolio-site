@@ -23,8 +23,8 @@ export default function PDFDownload() {
     
     generatePortfolioPDF({
       name: 'Alex Morgan',
-      title: 'Designer & Developer',
-      bio: 'With over a decade of experience in digital design and development, I help brands and startups create compelling visual identities and functional web experiences that resonate with their audiences.',
+      title: 'Replit Full-Stack Developer',
+      bio: 'Specialized in building production-ready web applications on Replit with AI-powered development, PostgreSQL databases, and scalable cloud deployments. Expert in leveraging Replit\'s ecosystem for rapid development and seamless deployment of full-stack solutions.',
       email: 'dematteolinda836@gmail.com',
       projects: projects.map(p => ({
         title: p.title,

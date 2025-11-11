@@ -55,18 +55,19 @@ export default function About() {
 
             <div className="space-y-4 text-muted-foreground leading-relaxed max-w-2xl">
               <p>
-                With over a decade of experience in digital design and development, I help brands 
-                and startups create compelling visual identities and functional web experiences 
-                that resonate with their audiences.
+                Specialized in building full-stack web applications on Replit, leveraging 
+                AI-powered development tools, zero-setup environments, and seamless cloud deployments. 
+                I create scalable solutions from concept to production with rapid iteration cycles.
               </p>
               <p>
-                My approach combines Swiss design principles with modern web technologies, 
-                resulting in clean, accessible, and performance-optimized solutions. I believe 
-                in the power of simplicity and the importance of every detail.
+                Expert in Replit's ecosystem including Autoscale Deployments for dynamic applications, 
+                integrated PostgreSQL databases, real-time collaboration features, and custom domain 
+                configurations. My workflow combines modern frameworks with Replit's powerful infrastructure.
               </p>
               <p>
-                Currently available for select projects and collaborations. Let's create 
-                something exceptional together.
+                From static sites to complex SaaS platforms, I build production-ready applications 
+                with clean code, responsive design, and optimal performance. Available for web 
+                development projects and technical consultations.
               </p>
             </div>
 

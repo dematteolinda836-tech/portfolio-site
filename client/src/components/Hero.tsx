@@ -30,8 +30,8 @@ export default function Hero() {
           transition={{ delay: 0.3, duration: 0.8 }}
           className="text-7xl md:text-8xl font-light leading-[0.9] tracking-tight mb-8"
         >
-          Creative Design<br />
-          <span className="font-normal">& Development</span>
+          Replit<br />
+          <span className="font-normal">Full-Stack Developer</span>
         </motion.h1>
 
         <motion.p
@@ -40,8 +40,9 @@ export default function Hero() {
           transition={{ delay: 0.5, duration: 0.6 }}
           className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed font-light"
         >
-          Crafting digital experiences through thoughtful design and clean code. 
-          Specializing in brand identity, web development, and user-centered solutions.
+          Building full-stack web applications on Replit with AI-powered development, 
+          seamless deployments, and modern cloud infrastructure. Specializing in rapid 
+          prototyping and production-ready solutions.
         </motion.p>
 
         <motion.button

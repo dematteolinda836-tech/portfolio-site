@@ -2,198 +2,198 @@
   "projects": [
     {
       "id": "1",
-      "title": "Brand Identity System",
-      "description": "A comprehensive visual identity for a sustainable fashion startup, including logo design, color palette, and brand guidelines.",
-      "tags": ["Branding", "Design System", "Visual Identity"],
+      "title": "SaaS Platform with AI Integration",
+      "description": "Full-stack SaaS built on Replit with AI-powered features, PostgreSQL database, user authentication, and Autoscale deployment for variable traffic handling.",
+      "tags": ["Replit", "Full-Stack", "AI Integration"],
       "palette": ["#2C3E50", "#E74C3C", "#ECF0F1", "#95A5A6"]
     },
     {
       "id": "2",
       "title": "E-Commerce Platform",
-      "description": "Full-stack development of a modern e-commerce platform with seamless checkout experience and inventory management.",
-      "tags": ["Web Development", "React", "Node.js"],
+      "description": "Modern e-commerce application deployed on Replit with integrated payment processing, inventory management, and real-time order tracking using PostgreSQL.",
+      "tags": ["Replit", "E-Commerce", "PostgreSQL"],
       "palette": ["#1A1A2E", "#16213E", "#0F3460", "#E94560"]
     },
     {
       "id": "3",
-      "title": "Mobile Banking App",
-      "description": "UX/UI design for a fintech mobile application focusing on accessibility and user-friendly financial management.",
-      "tags": ["UI/UX", "Mobile", "Fintech"],
+      "title": "Real-Time Collaboration Tool",
+      "description": "Multiplayer workspace built with Replit's collaboration features, enabling teams to code together with shared terminals and instant synchronization.",
+      "tags": ["Replit", "Real-Time", "Collaboration"],
       "palette": ["#667EEA", "#764BA2", "#F093FB", "#4FACFE"]
     },
     {
       "id": "4",
-      "title": "Editorial Magazine",
-      "description": "Art direction and layout design for a quarterly design magazine featuring emerging creative talent.",
-      "tags": ["Print Design", "Editorial", "Typography"],
+      "title": "API-First Backend Service",
+      "description": "RESTful API deployed on Replit with Reserved VM for continuous uptime, comprehensive documentation, and secure secrets management for API keys.",
+      "tags": ["Replit", "API", "Backend"],
       "palette": ["#000000", "#FFFFFF", "#FF6B6B", "#4ECDC4"]
     },
     {
       "id": "5",
-      "title": "Wellness Dashboard",
-      "description": "Data visualization dashboard for health metrics with intuitive charts and personalized insights.",
-      "tags": ["Data Viz", "Dashboard", "Healthcare"],
+      "title": "Analytics Dashboard",
+      "description": "Data visualization platform on Replit with PostgreSQL database, real-time metrics tracking, and custom reporting features for business intelligence.",
+      "tags": ["Replit", "Analytics", "Dashboard"],
       "palette": ["#38B2AC", "#805AD5", "#ED8936", "#F6E05E"]
     },
     {
       "id": "6",
-      "title": "Social Impact Campaign",
-      "description": "Creative campaign design for environmental awareness with motion graphics and interactive web experiences.",
-      "tags": ["Campaign", "Motion", "Web"],
+      "title": "Portfolio Website Generator",
+      "description": "Static site generator deployed on Replit with custom domain support, automatically generated project showcases, and PDF export functionality.",
+      "tags": ["Replit", "Static Site", "Generator"],
       "palette": ["#2D6A4F", "#52B788", "#74C69D", "#B7E4C7"]
     },
     {
       "id": "7",
-      "title": "Restaurant Booking System",
-      "description": "Streamlined reservation platform with real-time table management and customer relationship features.",
-      "tags": ["Web App", "Full-Stack", "Hospitality"],
+      "title": "Restaurant Management System",
+      "description": "Full-stack application on Replit with reservation booking, menu management, and integrated PostgreSQL for order processing and customer data.",
+      "tags": ["Replit", "Full-Stack", "PostgreSQL"],
       "palette": ["#D97706", "#F59E0B", "#FEF3C7", "#292524"]
     },
     {
       "id": "8",
-      "title": "Fitness Tracking App",
-      "description": "Cross-platform mobile app for workout logging, progress tracking, and personalized training plans.",
-      "tags": ["Mobile", "Health", "React Native"],
+      "title": "AI-Powered Content Platform",
+      "description": "Content management system leveraging Replit Agent for automated content generation, deployed with Autoscale for handling traffic spikes.",
+      "tags": ["Replit", "AI", "CMS"],
       "palette": ["#DC2626", "#EF4444", "#FEE2E2", "#1F2937"]
     },
     {
       "id": "9",
-      "title": "Corporate Website Redesign",
-      "description": "Modern website overhaul for a B2B tech company with focus on conversion optimization and lead generation.",
-      "tags": ["Web Design", "Corporate", "SEO"],
+      "title": "Task Automation Service",
+      "description": "Scheduled deployment on Replit running background jobs, automated workflows, and periodic data processing with email notifications.",
+      "tags": ["Replit", "Automation", "Scheduled"],
       "palette": ["#1E40AF", "#3B82F6", "#DBEAFE", "#111827"]
     },
     {
       "id": "10",
-      "title": "Podcast Production Branding",
-      "description": "Complete brand package for a business podcast including logo, show art, social templates, and website.",
-      "tags": ["Branding", "Media", "Content"],
+      "title": "Social Media Integration Hub",
+      "description": "Multi-platform social media aggregator built on Replit with secure API integrations, Object Storage for media files, and real-time updates.",
+      "tags": ["Replit", "API Integration", "Storage"],
       "palette": ["#7C3AED", "#8B5CF6", "#EDE9FE", "#18181B"]
     },
     {
       "id": "11",
-      "title": "Real Estate Listing Portal",
-      "description": "Property search platform with advanced filters, virtual tours, and agent dashboard for listings management.",
-      "tags": ["Web Platform", "Real Estate", "Vue.js"],
+      "title": "Real Estate Listing Platform",
+      "description": "Property search application on Replit with PostgreSQL database, image storage, advanced filtering, and custom domain for professional branding.",
+      "tags": ["Replit", "PostgreSQL", "Platform"],
       "palette": ["#059669", "#10B981", "#D1FAE5", "#171717"]
     },
     {
       "id": "12",
-      "title": "Educational Course Platform",
-      "description": "Online learning management system with video hosting, quizzes, progress tracking, and certification.",
-      "tags": ["EdTech", "Platform", "Full-Stack"],
+      "title": "Online Learning Platform",
+      "description": "Educational platform built on Replit with video hosting via Object Storage, progress tracking in PostgreSQL, and interactive code playgrounds.",
+      "tags": ["Replit", "EdTech", "Storage"],
       "palette": ["#0891B2", "#06B6D4", "#CFFAFE", "#0F172A"]
     },
     {
       "id": "13",
-      "title": "Travel Itinerary Planner",
-      "description": "Trip planning application with AI-powered recommendations, budget tracking, and collaborative features.",
-      "tags": ["Mobile", "Travel", "AI"],
+      "title": "Travel Booking Application",
+      "description": "Full-stack booking system on Replit with real-time availability checks, payment processing, PostgreSQL for reservations, and Autoscale deployment.",
+      "tags": ["Replit", "Booking", "Full-Stack"],
       "palette": ["#DB2777", "#EC4899", "#FCE7F3", "#27272A"]
     },
     {
       "id": "14",
       "title": "Music Streaming Interface",
-      "description": "Redesigned user interface for music streaming service with improved discovery and playlist curation.",
-      "tags": ["UI/UX", "Entertainment", "Design"],
+      "description": "Audio streaming platform on Replit with Object Storage for media files, PostgreSQL for user data, and optimized delivery through CDN integration.",
+      "tags": ["Replit", "Streaming", "Storage"],
       "palette": ["#15803D", "#22C55E", "#DCFCE7", "#09090B"]
     },
     {
       "id": "15",
       "title": "Event Management Software",
-      "description": "Comprehensive event planning tool with ticketing, attendee management, and analytics dashboard.",
-      "tags": ["SaaS", "Events", "Web App"],
+      "description": "Comprehensive event platform on Replit with ticketing, attendee management, PostgreSQL database, and real-time analytics dashboard.",
+      "tags": ["Replit", "Events", "Analytics"],
       "palette": ["#C026D3", "#D946EF", "#FAE8FF", "#0C0A09"]
     },
     {
       "id": "16",
-      "title": "Inventory Management System",
-      "description": "Enterprise solution for warehouse operations with barcode scanning, stock alerts, and reporting.",
-      "tags": ["Enterprise", "Logistics", "Backend"],
+      "title": "Inventory Tracking System",
+      "description": "Enterprise inventory solution built on Replit with Reserved VM deployment, PostgreSQL for stock management, and RESTful API for integrations.",
+      "tags": ["Replit", "Enterprise", "API"],
       "palette": ["#EA580C", "#F97316", "#FFEDD5", "#1C1917"]
     },
     {
       "id": "17",
-      "title": "Social Networking Platform",
-      "description": "Community-focused social app with groups, messaging, content sharing, and moderation tools.",
-      "tags": ["Social", "Platform", "React"],
+      "title": "Community Forum Platform",
+      "description": "Discussion forum on Replit with real-time updates, PostgreSQL for threads and comments, user authentication, and moderation tools.",
+      "tags": ["Replit", "Community", "Real-Time"],
       "palette": ["#2563EB", "#3B82F6", "#DBEAFE", "#030712"]
     },
     {
       "id": "18",
-      "title": "Recipe Sharing Community",
-      "description": "Culinary platform for sharing recipes, meal planning, shopping lists, and cooking tutorials.",
-      "tags": ["Community", "Food", "Web"],
+      "title": "Recipe Sharing Network",
+      "description": "Culinary platform deployed on Replit with image storage, PostgreSQL for recipes, social features, and custom domain for brand identity.",
+      "tags": ["Replit", "Social", "Storage"],
       "palette": ["#CA8A04", "#EAB308", "#FEF9C3", "#18181B"]
     },
     {
       "id": "19",
-      "title": "Project Management Tool",
-      "description": "Agile project management application with kanban boards, time tracking, and team collaboration.",
-      "tags": ["Productivity", "SaaS", "Enterprise"],
+      "title": "Project Management Dashboard",
+      "description": "Agile project tool on Replit with kanban boards, time tracking in PostgreSQL, real-time collaboration, and comprehensive reporting features.",
+      "tags": ["Replit", "Productivity", "Collaboration"],
       "palette": ["#7C2D12", "#EA580C", "#FED7AA", "#0A0A0A"]
     },
     {
       "id": "20",
-      "title": "Weather Forecast Dashboard",
-      "description": "Real-time weather visualization with detailed forecasts, maps, alerts, and historical data analysis.",
-      "tags": ["Data Viz", "API Integration", "Web"],
+      "title": "Weather API Service",
+      "description": "RESTful weather API on Replit with Reserved VM deployment, third-party API integration, data caching in PostgreSQL, and monitoring tools.",
+      "tags": ["Replit", "API", "Integration"],
       "palette": ["#0369A1", "#0EA5E9", "#E0F2FE", "#171717"]
     },
     {
       "id": "21",
       "title": "Customer Support Portal",
-      "description": "Help desk system with ticketing, knowledge base, live chat, and customer satisfaction tracking.",
-      "tags": ["SaaS", "Support", "Full-Stack"],
+      "description": "Help desk system built on Replit with ticketing in PostgreSQL, knowledge base with Object Storage, and email integration for notifications.",
+      "tags": ["Replit", "Support", "PostgreSQL"],
       "palette": ["#9333EA", "#A855F7", "#F3E8FF", "#0F172A"]
     },
     {
       "id": "22",
-      "title": "Portfolio Website Template",
-      "description": "Customizable portfolio template for creatives with gallery, case studies, and contact forms.",
-      "tags": ["Template", "Design", "Web"],
+      "title": "Interactive Portfolio Builder",
+      "description": "Portfolio template generator on Replit with customizable themes, project showcases, Static Deployment, and one-click custom domain setup.",
+      "tags": ["Replit", "Static", "Template"],
       "palette": ["#BE123C", "#E11D48", "#FFE4E6", "#27272A"]
     },
     {
       "id": "23",
-      "title": "Crypto Wallet Interface",
-      "description": "Secure cryptocurrency wallet app with transaction history, price tracking, and exchange integration.",
-      "tags": ["Blockchain", "Finance", "Mobile"],
+      "title": "Financial Tracker Application",
+      "description": "Personal finance app on Replit with budget tracking, expense categorization in PostgreSQL, data visualization, and secure authentication.",
+      "tags": ["Replit", "Finance", "PostgreSQL"],
       "palette": ["#0D9488", "#14B8A6", "#CCFBF1", "#09090B"]
     },
     {
       "id": "24",
       "title": "Job Board Platform",
-      "description": "Employment marketplace connecting job seekers with employers, featuring ATS integration and resume builder.",
-      "tags": ["Platform", "Careers", "Web"],
+      "description": "Employment marketplace on Replit with job listings in PostgreSQL, applicant tracking, resume storage via Object Storage, and email notifications.",
+      "tags": ["Replit", "Platform", "Storage"],
       "palette": ["#B91C1C", "#DC2626", "#FEE2E2", "#1C1917"]
     },
     {
       "id": "25",
-      "title": "Smart Home Control App",
-      "description": "IoT application for managing smart home devices with automation, scheduling, and energy monitoring.",
-      "tags": ["IoT", "Mobile", "Smart Home"],
+      "title": "Newsletter Management System",
+      "description": "Email campaign platform on Replit with subscriber management in PostgreSQL, scheduled deployments for automated sends, and analytics tracking.",
+      "tags": ["Replit", "Email", "Scheduled"],
       "palette": ["#4338CA", "#6366F1", "#E0E7FF", "#020617"]
     }
   ],
   "testimonials": [
     {
       "id": "1",
-      "quote": "Exceptional attention to detail and a true understanding of user-centered design. The final product exceeded all expectations.",
+      "quote": "Exceptional expertise in Replit development. Built our entire platform from scratch with seamless deployment and scalable infrastructure.",
       "name": "Sarah Chen",
       "title": "CEO, TechVentures",
       "avatar": "testimonial_1"
     },
     {
       "id": "2",
-      "quote": "A rare combination of technical excellence and creative vision. Delivered on time and transformed our digital presence.",
+      "quote": "Delivered a production-ready application on Replit faster than we thought possible. The integration with AI tools and databases was flawless.",
       "name": "Marcus Rodriguez",
       "title": "Founder, GreenStart",
       "avatar": "testimonial_2"
     },
     {
       "id": "3",
-      "quote": "Working together was seamless. The ability to translate complex requirements into elegant solutions is truly impressive.",
+      "quote": "Deep understanding of Replit's capabilities. From static sites to complex SaaS platforms, always delivers clean, efficient solutions.",
       "name": "Jennifer Walsh",
       "title": "Director of Product, FinCorp",
       "avatar": "testimonial_3"
