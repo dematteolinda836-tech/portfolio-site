@@ -1,0 +1,69 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Brand Identity System",
+      "description": "A comprehensive visual identity for a sustainable fashion startup, including logo design, color palette, and brand guidelines.",
+      "tags": ["Branding", "Design System", "Visual Identity"],
+      "palette": ["#2C3E50", "#E74C3C", "#ECF0F1", "#95A5A6"]
+    },
+    {
+      "id": "2",
+      "title": "E-Commerce Platform",
+      "description": "Full-stack development of a modern e-commerce platform with seamless checkout experience and inventory management.",
+      "tags": ["Web Development", "React", "Node.js"],
+      "palette": ["#1A1A2E", "#16213E", "#0F3460", "#E94560"]
+    },
+    {
+      "id": "3",
+      "title": "Mobile Banking App",
+      "description": "UX/UI design for a fintech mobile application focusing on accessibility and user-friendly financial management.",
+      "tags": ["UI/UX", "Mobile", "Fintech"],
+      "palette": ["#667EEA", "#764BA2", "#F093FB", "#4FACFE"]
+    },
+    {
+      "id": "4",
+      "title": "Editorial Magazine",
+      "description": "Art direction and layout design for a quarterly design magazine featuring emerging creative talent.",
+      "tags": ["Print Design", "Editorial", "Typography"],
+      "palette": ["#000000", "#FFFFFF", "#FF6B6B", "#4ECDC4"]
+    },
+    {
+      "id": "5",
+      "title": "Wellness Dashboard",
+      "description": "Data visualization dashboard for health metrics with intuitive charts and personalized insights.",
+      "tags": ["Data Viz", "Dashboard", "Healthcare"],
+      "palette": ["#38B2AC", "#805AD5", "#ED8936", "#F6E05E"]
+    },
+    {
+      "id": "6",
+      "title": "Social Impact Campaign",
+      "description": "Creative campaign design for environmental awareness with motion graphics and interactive web experiences.",
+      "tags": ["Campaign", "Motion", "Web"],
+      "palette": ["#2D6A4F", "#52B788", "#74C69D", "#B7E4C7"]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "1",
+      "quote": "Exceptional attention to detail and a true understanding of user-centered design. The final product exceeded all expectations.",
+      "name": "Sarah Chen",
+      "title": "CEO, TechVentures",
+      "avatar": "testimonial_1"
+    },
+    {
+      "id": "2",
+      "quote": "A rare combination of technical excellence and creative vision. Delivered on time and transformed our digital presence.",
+      "name": "Marcus Rodriguez",
+      "title": "Founder, GreenStart",
+      "avatar": "testimonial_2"
+    },
+    {
+      "id": "3",
+      "quote": "Working together was seamless. The ability to translate complex requirements into elegant solutions is truly impressive.",
+      "name": "Jennifer Walsh",
+      "title": "Director of Product, FinCorp",
+      "avatar": "testimonial_3"
+    }
+  ]
+}
