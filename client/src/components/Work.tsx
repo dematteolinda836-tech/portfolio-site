@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import ProjectCard from "./ProjectCard";
 import { useQuery } from "@tanstack/react-query";
+import { projectImages } from "@/lib/projectImages";
 
 interface Project {
   id: string;
@@ -49,10 +50,11 @@ export default function Work() {
             {projects.map((project, index) => (
               <ProjectCard
                 key={project.id}
+                id={project.id}
                 title={project.title}
                 description={project.description}
                 tags={project.tags}
-                palette={project.palette}
+                imageUrl={projectImages[project.id]}
                 delay={index * 0.1}
               />
             ))}

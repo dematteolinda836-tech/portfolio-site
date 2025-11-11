@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useQuery } from "@tanstack/react-query";
-import ProjectHeroSVG from "./ProjectHeroSVG";
+import { projectImages } from "@/lib/projectImages";
 
 interface Project {
   id: string;
@@ -61,7 +61,13 @@ export default function MosaicGallery() {
                 transition={{ duration: 0.5, delay: index * 0.05 }}
                 className={`group relative overflow-hidden rounded-md hover-elevate ${gridPattern[index % gridPattern.length]}`}
               >
-                <ProjectHeroSVG palette={project.palette} className="w-full h-full" />
+                {projectImages[project.id] && (
+                  <img 
+                    src={projectImages[project.id]} 
+                    alt={project.title}
+                    className="w-full h-full object-cover"
+                  />
+                )}
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center">
                   <p className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-lg font-light px-4 text-center">
                     {project.title}

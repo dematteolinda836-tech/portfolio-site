@@ -1,16 +1,16 @@
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
-import ProjectHeroSVG from "./ProjectHeroSVG";
 
 interface ProjectCardProps {
+  id: string;
   title: string;
   description: string;
   tags: string[];
-  palette: string[];
+  imageUrl?: string;
   delay?: number;
 }
 
-export default function ProjectCard({ title, description, tags, palette, delay = 0 }: ProjectCardProps) {
+export default function ProjectCard({ id, title, description, tags, imageUrl, delay = 0 }: ProjectCardProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -21,7 +21,13 @@ export default function ProjectCard({ title, description, tags, palette, delay =
     >
       <div className="border border-border rounded-md overflow-hidden hover-elevate active-elevate-2 transition-all">
         <div className="aspect-[4/3] overflow-hidden bg-muted">
-          <ProjectHeroSVG palette={palette} className="w-full h-full" />
+          {imageUrl && (
+            <img 
+              src={imageUrl} 
+              alt={title}
+              className="w-full h-full object-cover"
+            />
+          )}
         </div>
         
         <div className="p-8 space-y-4">
