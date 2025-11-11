@@ -1,0 +1,61 @@
+Design requirements:
+
+Type-driven, minimalist design emphasizing typography, whitespace, and hierarchy.
+
+Use neutral background (white/off-white) and a limited accent palette.
+
+Layout should feel airy and editorial, inspired by Swiss design principles.
+
+Include subtle scroll-based animations or fade-in transitions for section reveals.
+
+Features:
+
+About Section – brief intro, headshot, short bio, and social links.
+
+Work Section – grid of project cards (title, tags, description).
+
+Testimonials Section – quotes, client names, and optional avatars.
+
+Contact Section – simple contact form and email link.
+
+Mosaic Gallery – a dynamic, responsive gallery that visually represents projects.
+
+Hero Images for Projects – automatically generate mockups (device frames, scene renders, or mock screens) from project tags and palette colors.
+
+Downloadable One-Pager PDF – export a designed one-page portfolio summary with auto-generated cover art using the site’s color palette and typography (use jspdf or react-pdf).
+
+Technical requirements:
+
+Framework: React + Vite (or Next.js, whichever is more efficient).
+
+Styling: Tailwind CSS with modern typography scaling.
+
+Use Framer Motion for animations.
+
+Store project data in a simple projects.json file with title, description, tags, palette, and testimonial references.
+
+Include a script or button to generate the PDF dynamically.
+
+Generate placeholder hero images automatically (using an image generation API or pre-rendered SVG scenes).
+
+Typography & Layout:
+
+Use Inter, Satoshi, or Work Sans for clean type.
+
+Base spacing on a modular scale (e.g., 4/8/16/32 px increments).
+
+Large headlines, tight leading, and balanced paragraph width (~60–75 chars).
+
+Deliverables:
+
+Fully functional website with responsive layout.
+
+JSON-based content structure for easy updates.
+
+Mosaic gallery with generated visuals.
+
+One-pager PDF generation feature.
+
+Example placeholder data and assets.
+
+Goal: Create a professional, minimalist personal portfolio that feels design-forward and technically elegant — focusing on whitespace, typography, and generated visuals to showcase projects and testimonials cohesively.
