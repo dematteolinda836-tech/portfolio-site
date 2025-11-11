@@ -41,6 +41,139 @@
       "description": "Creative campaign design for environmental awareness with motion graphics and interactive web experiences.",
       "tags": ["Campaign", "Motion", "Web"],
       "palette": ["#2D6A4F", "#52B788", "#74C69D", "#B7E4C7"]
+    },
+    {
+      "id": "7",
+      "title": "Restaurant Booking System",
+      "description": "Streamlined reservation platform with real-time table management and customer relationship features.",
+      "tags": ["Web App", "Full-Stack", "Hospitality"],
+      "palette": ["#D97706", "#F59E0B", "#FEF3C7", "#292524"]
+    },
+    {
+      "id": "8",
+      "title": "Fitness Tracking App",
+      "description": "Cross-platform mobile app for workout logging, progress tracking, and personalized training plans.",
+      "tags": ["Mobile", "Health", "React Native"],
+      "palette": ["#DC2626", "#EF4444", "#FEE2E2", "#1F2937"]
+    },
+    {
+      "id": "9",
+      "title": "Corporate Website Redesign",
+      "description": "Modern website overhaul for a B2B tech company with focus on conversion optimization and lead generation.",
+      "tags": ["Web Design", "Corporate", "SEO"],
+      "palette": ["#1E40AF", "#3B82F6", "#DBEAFE", "#111827"]
+    },
+    {
+      "id": "10",
+      "title": "Podcast Production Branding",
+      "description": "Complete brand package for a business podcast including logo, show art, social templates, and website.",
+      "tags": ["Branding", "Media", "Content"],
+      "palette": ["#7C3AED", "#8B5CF6", "#EDE9FE", "#18181B"]
+    },
+    {
+      "id": "11",
+      "title": "Real Estate Listing Portal",
+      "description": "Property search platform with advanced filters, virtual tours, and agent dashboard for listings management.",
+      "tags": ["Web Platform", "Real Estate", "Vue.js"],
+      "palette": ["#059669", "#10B981", "#D1FAE5", "#171717"]
+    },
+    {
+      "id": "12",
+      "title": "Educational Course Platform",
+      "description": "Online learning management system with video hosting, quizzes, progress tracking, and certification.",
+      "tags": ["EdTech", "Platform", "Full-Stack"],
+      "palette": ["#0891B2", "#06B6D4", "#CFFAFE", "#0F172A"]
+    },
+    {
+      "id": "13",
+      "title": "Travel Itinerary Planner",
+      "description": "Trip planning application with AI-powered recommendations, budget tracking, and collaborative features.",
+      "tags": ["Mobile", "Travel", "AI"],
+      "palette": ["#DB2777", "#EC4899", "#FCE7F3", "#27272A"]
+    },
+    {
+      "id": "14",
+      "title": "Music Streaming Interface",
+      "description": "Redesigned user interface for music streaming service with improved discovery and playlist curation.",
+      "tags": ["UI/UX", "Entertainment", "Design"],
+      "palette": ["#15803D", "#22C55E", "#DCFCE7", "#09090B"]
+    },
+    {
+      "id": "15",
+      "title": "Event Management Software",
+      "description": "Comprehensive event planning tool with ticketing, attendee management, and analytics dashboard.",
+      "tags": ["SaaS", "Events", "Web App"],
+      "palette": ["#C026D3", "#D946EF", "#FAE8FF", "#0C0A09"]
+    },
+    {
+      "id": "16",
+      "title": "Inventory Management System",
+      "description": "Enterprise solution for warehouse operations with barcode scanning, stock alerts, and reporting.",
+      "tags": ["Enterprise", "Logistics", "Backend"],
+      "palette": ["#EA580C", "#F97316", "#FFEDD5", "#1C1917"]
+    },
+    {
+      "id": "17",
+      "title": "Social Networking Platform",
+      "description": "Community-focused social app with groups, messaging, content sharing, and moderation tools.",
+      "tags": ["Social", "Platform", "React"],
+      "palette": ["#2563EB", "#3B82F6", "#DBEAFE", "#030712"]
+    },
+    {
+      "id": "18",
+      "title": "Recipe Sharing Community",
+      "description": "Culinary platform for sharing recipes, meal planning, shopping lists, and cooking tutorials.",
+      "tags": ["Community", "Food", "Web"],
+      "palette": ["#CA8A04", "#EAB308", "#FEF9C3", "#18181B"]
+    },
+    {
+      "id": "19",
+      "title": "Project Management Tool",
+      "description": "Agile project management application with kanban boards, time tracking, and team collaboration.",
+      "tags": ["Productivity", "SaaS", "Enterprise"],
+      "palette": ["#7C2D12", "#EA580C", "#FED7AA", "#0A0A0A"]
+    },
+    {
+      "id": "20",
+      "title": "Weather Forecast Dashboard",
+      "description": "Real-time weather visualization with detailed forecasts, maps, alerts, and historical data analysis.",
+      "tags": ["Data Viz", "API Integration", "Web"],
+      "palette": ["#0369A1", "#0EA5E9", "#E0F2FE", "#171717"]
+    },
+    {
+      "id": "21",
+      "title": "Customer Support Portal",
+      "description": "Help desk system with ticketing, knowledge base, live chat, and customer satisfaction tracking.",
+      "tags": ["SaaS", "Support", "Full-Stack"],
+      "palette": ["#9333EA", "#A855F7", "#F3E8FF", "#0F172A"]
+    },
+    {
+      "id": "22",
+      "title": "Portfolio Website Template",
+      "description": "Customizable portfolio template for creatives with gallery, case studies, and contact forms.",
+      "tags": ["Template", "Design", "Web"],
+      "palette": ["#BE123C", "#E11D48", "#FFE4E6", "#27272A"]
+    },
+    {
+      "id": "23",
+      "title": "Crypto Wallet Interface",
+      "description": "Secure cryptocurrency wallet app with transaction history, price tracking, and exchange integration.",
+      "tags": ["Blockchain", "Finance", "Mobile"],
+      "palette": ["#0D9488", "#14B8A6", "#CCFBF1", "#09090B"]
+    },
+    {
+      "id": "24",
+      "title": "Job Board Platform",
+      "description": "Employment marketplace connecting job seekers with employers, featuring ATS integration and resume builder.",
+      "tags": ["Platform", "Careers", "Web"],
+      "palette": ["#B91C1C", "#DC2626", "#FEE2E2", "#1C1917"]
+    },
+    {
+      "id": "25",
+      "title": "Smart Home Control App",
+      "description": "IoT application for managing smart home devices with automation, scheduling, and energy monitoring.",
+      "tags": ["IoT", "Mobile", "Smart Home"],
+      "palette": ["#4338CA", "#6366F1", "#E0E7FF", "#020617"]
     }
   ],
   "testimonials": [

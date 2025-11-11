@@ -49,12 +49,12 @@ export default function Contact() {
             <div>
               <h3 className="text-2xl font-normal mb-4">Direct Contact</h3>
               <a
-                href="mailto:hello@example.com"
+                href="mailto:dematteolinda836@gmail.com"
                 className="flex items-center gap-3 text-lg hover-elevate active-elevate-2 inline-flex"
                 data-testid="link-email-direct"
               >
                 <Mail className="w-5 h-5" />
-                <span>hello@example.com</span>
+                <span>dematteolinda836@gmail.com</span>
               </a>
             </div>
 

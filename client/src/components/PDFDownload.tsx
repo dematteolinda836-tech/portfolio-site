@@ -25,7 +25,7 @@ export default function PDFDownload() {
       name: 'Alex Morgan',
       title: 'Designer & Developer',
       bio: 'With over a decade of experience in digital design and development, I help brands and startups create compelling visual identities and functional web experiences that resonate with their audiences.',
-      email: 'hello@example.com',
+      email: 'dematteolinda836@gmail.com',
       projects: projects.map(p => ({
         title: p.title,
         description: p.description,

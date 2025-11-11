@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, Twitter } from "lucide-react";
-import headshot from "@assets/generated_images/Professional_headshot_portrait_photo_2725addb.png";
+import headshot from "@assets/WhatsApp Image 2025-11-10 at 6.46.43 PM_1762829429161.jpeg";
 
 const socialLinks = [
   { icon: Twitter, href: "#", label: "Twitter", testId: "link-twitter" },
