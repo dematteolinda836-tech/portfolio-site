@@ -26,12 +26,9 @@ export default function Work() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <p className="text-xs uppercase tracking-widest text-muted-foreground mb-8 font-light">
-            Selected Work
+          <p className="text-xs uppercase tracking-widest text-muted-foreground mb-16 font-light">
+            Featured Work
           </p>
-          <h2 className="text-5xl md:text-6xl font-light leading-tight mb-16 max-w-3xl">
-            Projects that blend form and function
-          </h2>
         </motion.div>
 
         {isLoading ? (
